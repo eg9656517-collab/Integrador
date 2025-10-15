@@ -1,2 +1,17 @@
-# Integrador
-guardo los archivos
+# INFORMACION SOBRE GITHUB Y MY REPOSITORIO
+
+## INFORMACION
+Dentro del repositorio se encuentra estructurado de la siguiente manera
+### **INTEGRADOR II**
+#### DOCUMENTO CORTE I.docx
+#### PRECENTACION CANVA
+#### MarKMap
+        Index.html
+### **ESTRUCTURAS DISCRETAS**
+#### DOCUMENTO DE RELACIONES DE CONJUNTO CORET II.docx
+### **PROGRAMACION ESTRUCTURADA**
+#### CAPTURAS DEL DISEÑO EN FIGMA 
+### **FUNDAMENTOS DE LA INGENIERIA**
+#### METODOLOGIA SCRUM
+### **TI EN LA EMPRESA**
+#### MAPEO DEL SOFTWARE
