@@ -12,6 +12,6 @@ Dentro del repositorio se encuentra estructurado de la siguiente manera
 ### **PROGRAMACION ESTRUCTURADA**
 #### CAPTURAS DEL DISEÑO EN FIGMA 
 ### **FUNDAMENTOS DE LA INGENIERIA**
-#### METODOLOGIA SCRUM
+#### METODOLOGIA SCRUM.docx
 ### **TI EN LA EMPRESA**
-#### MAPEO DEL SOFTWARE
+#### MAPEO DEL SOFTWARE.docx
